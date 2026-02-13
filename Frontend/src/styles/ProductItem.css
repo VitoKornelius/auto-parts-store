@@ -1,0 +1,33 @@
+.product-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .product-image img {
+    width: 100%;
+    height: auto;
+    max-width: 200px;
+  }
+  
+  .product-details {
+    margin-top: 10px;
+  }
+  
+  .add-to-cart-button {
+    align-self: flex-start; /* Позиціонування відносно власного контейнера */
+    margin-top: auto; /* Зробити кнопку внизу від інших елементів */
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+  }
+  
+  .add-to-cart-button:hover {
+    background-color: #0056b3;
+  }
+  

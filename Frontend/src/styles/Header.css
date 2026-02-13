@@ -1,0 +1,66 @@
+/* Header.css */
+
+/* Стилі для хедера */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+  }
+  
+  .header h2 {
+    margin: 0;
+  }
+  
+  .header button {
+    background-color: #ff4500;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+  }
+  
+  .header button:hover {
+    background-color: #cc3700;
+  }
+  
+  /* Стилі для тексту заголовка */
+  .store-title {
+    text-align: center;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    font-size: 45px;
+    font-family: 'Trattatello', fantasy; 
+    flex-grow: 1; /* Займає вільний простір, щоб назва була в центрі */
+  }
+  
+  /* Стилі для навігаційних посилань */
+  .nav-links {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center; /* Центруємо елементи по горизонталі */
+  }
+  
+  .nav-links li {
+    margin-right: 20px;
+  }
+  
+  .nav-links li:last-child {
+    margin-right: 0;
+  }
+  
+  .nav-link {
+    color: rgb(7, 7, 7);
+    text-decoration: none;
+    padding: 8px 12px;
+  }
+  
+  .nav-link:hover {
+    background-color: #555;
+    color: white;
+  }
+  
